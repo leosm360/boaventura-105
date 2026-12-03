@@ -334,7 +334,7 @@ export const TrainingSection: React.FC = () => {
           {/* Machine Photo */}
           <div className="lg:col-span-4 rounded-3xl overflow-hidden relative min-h-[320px] border border-white/10">
             <img
-              src="/images/cat-416e-profile.jpg"
+              src="./images/cat-416e-profile.jpg"
               alt="Retroescavadeira CAT 416E Boaventura 105 utilizada no curso prático"
               className="w-full h-full object-cover"
             />

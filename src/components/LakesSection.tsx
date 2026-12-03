@@ -99,7 +99,7 @@ export const LakesSection: React.FC = () => {
 
               <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden select-none border border-aqua-400/20">
                 <img
-                  src="/images/cat-dam-excavation.jpg"
+                  src="./images/cat-dam-excavation.jpg"
                   alt="Represa escavada e limpa pela Boaventura 105"
                   className="absolute inset-0 w-full h-full object-cover"
                 />
@@ -112,7 +112,7 @@ export const LakesSection: React.FC = () => {
                   style={{ clipPath: `inset(0 ${100 - sliderPos}% 0 0)` }}
                 >
                   <img
-                    src="/images/cat-lake-basin.jpg"
+                    src="./images/cat-lake-basin.jpg"
                     alt="Retroescavadeira CAT 416E em operação de limpeza de represa"
                     className="absolute inset-0 w-full h-full object-cover"
                   />
