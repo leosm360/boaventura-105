@@ -2,11 +2,22 @@ import React from 'react';
 import { Box, Layers, GraduationCap, MessageCircle } from 'lucide-react';
 import { getWhatsAppUrl } from '../data/business';
 
-/**
- * Barra de navegação inferior fixa exclusiva para Mobile (Thumb-Friendly UX)
- * Permite saltar rapidamente para a Retroescavadeira 3D, Terraplanagem, Curso ou WhatsApp.
- */
-export const MobileDock: React.FC = () => {
+interface MobileDockProps {
+  onNavigate?: (href: string, label: string) => void;
+}
+
+export const MobileDock: React.FC<MobileDockProps> = ({ onNavigate }) => {
+  const handleNav = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    href: string,
+    label: string
+  ) => {
+    if (onNavigate) {
+      e.preventDefault();
+      onNavigate(href, label);
+    }
+  };
+
   return (
     <div className="lg:hidden fixed bottom-3 left-3 right-3 z-50 pointer-events-none">
       <nav
@@ -15,7 +26,8 @@ export const MobileDock: React.FC = () => {
       >
         <a
           href="#topo"
-          className="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-zinc-300 hover:text-solar-400 active:bg-white/10 transition-colors"
+          onClick={(e) => handleNav(e, '#topo', 'Simulador 3D')}
+          className="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-zinc-200 hover:text-solar-400 active:bg-white/10 transition-colors"
         >
           <Box className="w-4 h-4" />
           <span className="font-mono text-[10px]">3D Vivo</span>
@@ -23,7 +35,8 @@ export const MobileDock: React.FC = () => {
 
         <a
           href="#terraplanagem"
-          className="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-zinc-300 hover:text-solar-400 active:bg-white/10 transition-colors"
+          onClick={(e) => handleNav(e, '#terraplanagem', 'Terraplanagem')}
+          className="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-zinc-200 hover:text-solar-400 active:bg-white/10 transition-colors"
         >
           <Layers className="w-4 h-4" />
           <span className="font-mono text-[10px]">Serviços</span>
@@ -31,7 +44,8 @@ export const MobileDock: React.FC = () => {
 
         <a
           href="#curso"
-          className="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-zinc-300 hover:text-solar-400 active:bg-white/10 transition-colors"
+          onClick={(e) => handleNav(e, '#curso', 'Curso Prático')}
+          className="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-zinc-200 hover:text-solar-400 active:bg-white/10 transition-colors"
         >
           <GraduationCap className="w-4 h-4" />
           <span className="font-mono text-[10px]">Aulas</span>
