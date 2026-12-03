@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #f6f7f9;
+    color: #0d1017;
+    scroll-behavior: smooth;
+    font-family: 'Sora', system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #f6f7f9;
+    color: #0d1017;
+  }
+
+  section[id],
+  footer[id] {
+    scroll-margin-top: 84px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f6f7f9;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd2dc;
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #0f131b;
+  }
+}
+
+@layer utilities {
+  /* Creative Futuristic Section Backgrounds */
+  .bg-hero-futuristic {
+    background-color: #f6f7f9;
+    background-image:
+      radial-gradient(circle at 80% 18%, rgba(245, 158, 11, 0.14), transparent 42%),
+      radial-gradient(circle at 12% 72%, rgba(20, 184, 166, 0.11), transparent 44%),
+      linear-gradient(to right, rgba(15, 19, 27, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 19, 27, 0.04) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+  }
+
+  .bg-earthworks-tech {
+    background-color: #0b0e14;
+    background-image:
+      radial-gradient(circle at 18% 15%, rgba(245, 158, 11, 0.18), transparent 45%),
+      radial-gradient(circle at 85% 82%, rgba(56, 189, 248, 0.08), transparent 42%),
+      radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 26px 26px;
+  }
+
+  .bg-hydro-abyss {
+    background-color: #04161b;
+    background-image:
+      radial-gradient(ellipse at 75% 20%, rgba(20, 184, 166, 0.24), transparent 52%),
+      radial-gradient(ellipse at 15% 85%, rgba(6, 182, 212, 0.14), transparent 48%),
+      repeating-radial-gradient(
+        circle at 75% 20%,
+        rgba(45, 212, 191, 0.05) 0px,
+        rgba(45, 212, 191, 0.05) 1px,
+        transparent 1px,
+        transparent 46px
+      );
+  }
+
+  .bg-materials-studio {
+    background-color: #f8f9fb;
+    background-image:
+      radial-gradient(circle at 90% 10%, rgba(245, 158, 11, 0.1), transparent 40%),
+      linear-gradient(135deg, rgba(15, 19, 27, 0.03) 25%, transparent 25%),
+      linear-gradient(225deg, rgba(15, 19, 27, 0.03) 25%, transparent 25%);
+    background-size: 100% 100%, 48px 48px, 48px 48px;
+  }
+
+  .bg-academy-cyber {
+    background-color: #080a0f;
+    background-image:
+      radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.2), transparent 52%),
+      linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    background-size: 100% 100%, 56px 56px, 56px 56px;
+  }
+
+  .glass-light {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(15, 19, 27, 0.08);
+  }
+
+  .glass-dark {
+    background: linear-gradient(145deg, rgba(25, 32, 44, 0.72), rgba(13, 17, 24, 0.86));
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+  }
+
+  .glass-hydro {
+    background: linear-gradient(145deg, rgba(12, 54, 62, 0.65), rgba(5, 26, 32, 0.88));
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(45, 212, 191, 0.22);
+  }
+
+  .text-gradient-solar {
+    background: linear-gradient(120deg, #ffffff 0%, #fde68a 48%, #f59e0b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-gradient-aqua {
+    background: linear-gradient(120deg, #ffffff 0%, #99f6e4 50%, #2dd4bf 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
